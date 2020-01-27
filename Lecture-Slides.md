@@ -1,0 +1,1 @@
+[Lecture 1 - Sound Toys and Playful Composition](https://docs.google.com/presentation/d/1mTd44nCC9BpkVFZU2AuNusNqhPVfYAMVVTs2Z3PMytQ/edit?usp=sharing)
