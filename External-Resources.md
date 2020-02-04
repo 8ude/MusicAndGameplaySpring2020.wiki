@@ -1,4 +1,4 @@
-# Some External Websites and References for Music
+# Some External Websites and References for Music, Synths, etc
 
 [Open Music Theory - Collections and Scales](http://openmusictheory.com/scales2.html)
 
