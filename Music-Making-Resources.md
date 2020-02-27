@@ -4,7 +4,7 @@ I taught a short unit on music making for [AUDIO FOR DIGITAL GAMES](https://gith
 
 ## Some free (or free-ish) programs for music making:
 
-[SUN VOX](https://www.warmplace.ru/soft/sunvox/) - a free, small, program that runs on everything, including Palm Pilots. You can input notes live, or use a tracker-style interface for making songs.
+[SUN VOX](https://www.warmplace.ru/soft/sunvox/) - a free, small, program that runs on everything, including Palm Pilots. You can input notes live, or use a tracker-style interface for making songs.  [Here's a good, digestible tutorial series](https://www.youtube.com/watch?v=FJh6yiKPqE4&list=PL62F503E7722DB7CC)
 
 [BOSCA CEOIL](https://boscaceoil.net/) - designed by Terry Cavanaugh (of Dicey Dungeons and Super Hexagon fame), this is a simple-ish sketchpad that's designed to be beginner friendly.  It definitely has some limitations for importing and exporting, but is still pretty good for getting ideas down.
 
