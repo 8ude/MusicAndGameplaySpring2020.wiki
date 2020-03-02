@@ -62,6 +62,18 @@ Also make sure your "Beat Events" List is empty
 
 ![EmptyBeatEvents](https://user-images.githubusercontent.com/6278122/75713616-27c18600-5c98-11ea-8011-5c6f07da11cf.png)
 
+
 Hit **Play**; if all goes well, you should see your level!
 
 ![Result](https://user-images.githubusercontent.com/6278122/75713625-2abc7680-5c98-11ea-95d0-59ef37627756.png)
+
+
+If you need to change anything about how the JSON file is parsed it will be in the **PrepareData** method of **Beatmap.cs**
+
+![PrepareData](https://user-images.githubusercontent.com/6278122/75714061-fe552a00-5c98-11ea-8f19-df5f0c76ab30.png)
+
+In particular, this switch statement is assigning KeyCodes based on the Note name.  So if you're adding cues, or changing the inputKeys, you need to make sure that is reflected here.
+
+![SwitchNoteName](https://user-images.githubusercontent.com/6278122/75714114-162cae00-5c99-11ea-891b-4cf263cba0c4.png)
+
+I admit that this code is a bit error prone, so let me know if you encounter any troubles!
