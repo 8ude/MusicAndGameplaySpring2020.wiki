@@ -64,4 +64,4 @@ Also make sure your "Beat Events" List is empty
 
 Hit **Play**; if all goes well, you should see your level!
 
-![](https://imgur.com/Pzm8anW)
+<blockquote class="imgur-embed-pub" lang="en" data-id="pVFF9eW"><a href="https://imgur.com/pVFF9eW">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
