@@ -4,7 +4,7 @@ We now have a JSON parsing utility in the RhythmGameBasic project.  This scans t
 
 To start, open your project in Reaper (or a similar DAW - I recommend using something that has a "piano roll" MIDI editor).  If you made your music in a different program, import it to reaper by dragging it into the timeline, or doing Insert > MediaFile
 
-![](https://imgur.com/gzR8TAQ)
+![ReaperTimeline](https://user-images.githubusercontent.com/6278122/75712746-6fdfa900-5c96-11ea-8e4e-10b71c26f114.png)
 
 Make sure the tempo under "BPM" matches the song tempo
 
@@ -64,4 +64,4 @@ Also make sure your "Beat Events" List is empty
 
 Hit **Play**; if all goes well, you should see your level!
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="pVFF9eW"><a href="https://imgur.com/pVFF9eW">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://imgur.com/Pzm8anW)
