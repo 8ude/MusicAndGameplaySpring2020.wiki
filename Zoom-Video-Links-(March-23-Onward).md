@@ -4,5 +4,4 @@ Note that these may need an NYU sign in
 
 ### [March 23 Class - Synesthetics](https://nyu.zoom.us/rec/share/upNeFIvw60VLXJ2W8UfHZJ5mEZTfaaa82nAa_vQNmRlBAmW7EisYGQh0zjHsovIc)
 
-### [April 6 Class]
-(https://nyu.zoom.us/rec/share/18FTdKzhsXFIe9br9V2cVYoBJpzrT6a8gSAd_PYMnR3-TNPyfGnnXK9TU1eEihbV)
+### [April 6 Class](https://nyu.zoom.us/rec/share/18FTdKzhsXFIe9br9V2cVYoBJpzrT6a8gSAd_PYMnR3-TNPyfGnnXK9TU1eEihbV)
