@@ -24,17 +24,17 @@ Normally these are "VSTs", which is a proprietary format synonymous with audio p
 
 [Dexed](https://www.kvraudio.com/product/dexed-by-digital-suburban) -- a difficult but powerful FM synth
 
-[TAL Noisemaker]( -- another subtractive synth
+[TAL Noisemaker](https://tal-software.com/products/tal-noisemaker) -- another subtractive synth
 
-VCV -- a free modular synth that you can use as a plugin or route to your DAW
+[VCV Rack](https://vcvrack.com/) -- a free modular synth that you can use as a plugin or route to your DAW
 
-AlterEgo -- a vaporwave favorite that lets you do musical text to speech
+[AlterEgo](https://www.plogue.com/products/alter-ego.html) -- a vaporwave favorite that lets you do musical text to speech
 
 ## FREE AUDIO EFFECTS:
 
 [Valhalla Frequency Echo](https://valhalladsp.com/shop/delay/valhalla-freq-echo/) -- gives you some nice weird sounds to mess around with, makes things wild
 
-[GlitchMachines Hysteresis and Fracture] -- another "mangler," these kinds of effects are used a lot in sci fi games like Prey
+[GlitchMachines Hysteresis and Fracture](https://glitchmachines.com/products/fracture/) -- another "mangler," these kinds of effects are used a lot in sci fi games like Prey
 
 You can honestly look up "best free virtual instruments" or "best free [insert effect here]" and get a lot of good stuff.  I recommend sticking with brands that make paid plugins as well, as they will probably be around in a few years to update their stuff!
 
