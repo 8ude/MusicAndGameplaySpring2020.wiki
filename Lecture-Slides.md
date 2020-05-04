@@ -5,3 +5,5 @@
 [Rhythm Games](https://docs.google.com/presentation/d/1MgR0Gj3cFWOChEyxGbfkWiES3Tl7o6oG5RVp1UnLFGc/edit?usp=sharing)
 
 [Synesthetics](https://docs.google.com/presentation/d/1W-1zqdTKs6G0XkGscJ-J6dE8JtALpRRGIZCedUxWD_Y/edit?usp=sharing)
+
+[Motion Controls, VR, and Social Spaces](https://docs.google.com/presentation/d/1jbVt5YNhSKhEdbffxbyUGGsUHzd_5jYf7u2bjR-Oovs/edit?usp=sharing)
